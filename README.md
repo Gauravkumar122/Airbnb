@@ -33,7 +33,8 @@ This interactive Power BI dashboard analyzes **279,712 Airbnb listings** across 
 * **Data Cleaning (Power Query):** Handled missing values, standardized city/property categories, and formatted date columns.
 
 ---
-
+## Onedrive link of Airbnb Performance Dashboard
+https://1drv.ms/f/c/c216b0a249d8f804/IgATpsh45qoxTYUtLS2-4Ov7AZQAnJz6f-e9BY09vdMOJ2A?e=ZnaaUZ
 ## 📸 Dashboard Preview
 <img width="733" height="502" alt="Screenshot 2027-01-01 094539" src="https://github.com/user-attachments/assets/9a82f09b-bb06-4bde-aac0-19987bf062a4" />
 <img width="752" height="495" alt="Screenshot 2027-01-01 094525" src="https://github.com/user-attachments/assets/9e1691fb-308e-4966-8560-37c1c30a397c" />
